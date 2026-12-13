@@ -1,0 +1,9 @@
+{
+  "appId": "com.sahhanoglu.ingilizce",
+  "appName": "ŞAHHANOĞLU İNGİLİZCE",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": true
+  }
+}

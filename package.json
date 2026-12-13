@@ -1,0 +1,15 @@
+{
+  "name": "sahhanoglu-ingilizce",
+  "version": "27.0.0",
+  "description": "ŞAHHANOĞLU İNGİLİZCE - YÖKDİL Sağlık (1413 Kelime + 4933 Soru)",
+  "scripts": {
+    "cap:sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.0",
+    "@capacitor/android": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}
